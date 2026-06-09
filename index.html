@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hotline: A Foreigner's Survival Guide to Korea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/slide-warmup.css" />
+  <link rel="stylesheet" href="css/slide-board.css" />
+  <link rel="stylesheet" href="css/slide-scriptlab.css" />
+  <link rel="stylesheet" href="css/slide-sponsors.css" />
+  <link rel="stylesheet" href="css/slide-broadcast.css" />
+  <link rel="stylesheet" href="css/emergency-overlay.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV BAR
+  ============================================================ -->
+  <nav id="main-nav">
+    <div class="nav-logo">THE HOTLINE</div>
+    <div class="nav-links">
+      <button class="nav-btn active" data-slide="slide-board">
+        <span class="nav-num">01</span> Hotline Board
+      </button>
+      <button class="nav-btn" data-slide="slide-scriptlab">
+        <span class="nav-num">02</span> Script Lab
+      </button>
+      <button class="nav-btn" data-slide="slide-sponsors">
+        <span class="nav-num">03</span> Sponsor Market
+      </button>
+      <button class="nav-btn" data-slide="slide-broadcast">
+        <span class="nav-num">04</span> Live Broadcast
+      </button>
+    </div>
+    <div class="nav-signal">
+      <span class="signal-dot"></span> ON AIR
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       SLIDE CONTAINER — only one slide visible at a time
+  ============================================================ -->
+  <div id="slide-container">
+
+    <!-- ==========================================
+         SLIDE: VOCAL WARM-UP
+         Shown automatically at launch, disappears
+         the moment any nav button is clicked
+    ========================================== -->
+    <div class="slide active" id="slide-warmup">
+      <div class="warmup-inner">
+        <p class="warmup-label">Vocal Warm-Up &mdash; Three Times Fast!</p>
+        <p class="warmup-sentence">
+          The foreign teacher forgot his wallet at the front of the pharmacy,
+          so he paid for forty packets of fast food with a funny photo.
+        </p>
+      </div>
+    </div>
+
+
+    <!-- ==========================================
+         SLIDE 01: HOTLINE BOARD
+    ========================================== -->
+    <div class="slide" id="slide-board">
+
+      <!-- State A: Number picker -->
+      <div class="board-state" id="board-picker">
+        <h1 class="slide-title">The Hotline Board</h1>
+        <p class="slide-sub">Pick a number between 1 and 100</p>
+
+        <div class="number-input-row">
+          <button class="num-arrow" id="num-down">&#9660;</button>
+          <input
+            type="number"
+            id="topic-number"
+            min="1"
+            max="100"
+            value="1"
+            class="num-input"
+          />
+          <button class="num-arrow" id="num-up">&#9650;</button>
+        </div>
+
+        <button class="submit-btn" id="topic-submit">REVEAL TOPIC</button>
+      </div>
+
+      <!-- State B: Topic reveal -->
+      <div class="board-state hidden" id="board-reveal">
+        <div class="reveal-category" id="reveal-category"></div>
+        <div class="reveal-subject-label">Today's Subject</div>
+        <div class="reveal-subject" id="reveal-subject"></div>
+        <div class="reveal-vibe" id="reveal-vibe"></div>
+        <div class="reveal-instruction">
+          Write down your number. You will need it all lesson.
+        </div>
+        <button class="pick-again-btn" id="pick-again">Pick Another Number</button>
+      </div>
+
+    </div>
+
+
+    <!-- ==========================================
+         SLIDE 02: SCRIPT LAB
+    ========================================== -->
+    <div class="slide" id="slide-scriptlab">
+
+      <!-- Part tabs -->
+      <div class="lab-tab-bar">
+        <button class="lab-tab active" data-part="part-intro">Part 1: Intro</button>
+        <button class="lab-tab" data-part="part-thoughts">Part 1.5: First Thoughts</button>
+        <button class="lab-tab" data-part="part-stretch">Part 1.5b: Stretch</button>
+        <button class="lab-tab" data-part="part-countdown">Part 2: Countdown</button>
+      </div>
+
+      <!-- PART 1: Generic intro template -->
+      <div class="lab-part active" id="part-intro">
+        <div class="lab-split">
+          <div class="lab-left">
+            <div class="script-line">
+              <span class="host-tag">BOTH</span>
+              "This is the
+              <span class="blank-highlight">[Podcast Type]</span>
+              from Jamsil Girls Middle School."
+            </div>
+            <div class="script-line">
+              <span class="host-tag">HOST A</span>
+              "I'm <span class="blank-highlight">___________</span>."
+            </div>
+            <div class="script-line">
+              <span class="host-tag">HOST B</span>
+              "And I'm <span class="blank-highlight">___________</span>."
+            </div>
+            <div class="script-line">
+              <span class="host-tag">HOST A</span>
+              "Today we are going to
+              <span class="verb-choice" data-verb="discuss">discuss</span>
+              <span class="verb-choice" data-verb="talk about">talk about</span>
+              <span class="verb-choice" data-verb="break down">break down</span>
+              <span class="verb-choice" data-verb="investigate">investigate</span>
+              <span class="verb-choice" data-verb="remind you about">remind you about</span>
+              <span class="blank-highlight">[Subject]</span>."
+            </div>
+          </div>
+          <div class="lab-right">
+            <div class="formula-box">
+              <div class="formula-label">Your Goal</div>
+              <div class="formula-text">Perform this intro out loud.<br>Your teacher is listening.</div>
+            </div>
+            <div class="formula-box dim">
+              <div class="formula-label">Tip</div>
+              <div class="formula-text">Say it like a real radio host.<br>Not a robot. Not a whisper.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART 1.5: First thoughts discussion -->
+      <div class="lab-part hidden" id="part-thoughts">
+        <div class="lab-split">
+          <div class="lab-left">
+            <div class="discussion-prompt">
+              <div class="prompt-label">Discuss with your partner</div>
+              <div class="prompt-text">Korean is okay. Take notes.</div>
+              <div class="prompt-question">
+                What is your <em>first honest thought</em> about your subject?<br />
+                How does it make you feel? Why?
+              </div>
+            </div>
+            <div class="script-line">
+              <span class="host-tag">HOST A</span>
+              "My first thought about
+              <span class="blank-highlight">[Subject]</span>
+              is that it is
+              <span class="blank-highlight">___________</span>
+              because
+              <span class="because-word">because</span>
+              <span class="blank-highlight">___________</span>."
+            </div>
+            <div class="script-line">
+              <span class="host-tag">HOST B</span>
+              "I think this topic is
+              <span class="blank-highlight">___________</span>
+              because
+              <span class="because-word">because</span>
+              <span class="blank-highlight">___________</span>."
+            </div>
+          </div>
+          <div class="lab-right">
+            <!-- Timer lives here -->
+            <div class="mini-timer-box">
+              <div class="mini-timer-label">Discussion Timer</div>
+              <div class="mini-timer-display" id="mini-timer">02:00</div>
+              <div class="mini-timer-controls">
+                <button class="mini-btn" id="mini-start">START</button>
+                <button class="mini-btn" id="mini-reset">RESET</button>
+              </div>
+            </div>
+            <div class="formula-box">
+              <div class="formula-label">The Rule</div>
+              <div class="formula-text">Every opinion needs a<br><span class="because-word">because</span>.<br>No exceptions.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART 1.5b: Differentiation / Stretch -->
+      <div class="lab-part hidden" id="part-stretch">
+        <div class="stretch-split">
+          <div class="stretch-card advanced">
+            <div class="stretch-label">Advanced Students</div>
+            <div class="stretch-title">Stretch Yourself</div>
+            <ul class="stretch-list">
+              <li>Add a <strong>second reason</strong> after your because.</li>
+              <li>Use a word your partner has <strong>not used yet</strong>.</li>
+              <li>Can you make your classmates <strong>laugh or react</strong>?</li>
+              <li>Replace a normal adjective with something <strong>specific and weird</strong>.</li>
+            </ul>
+            <div class="stretch-example">
+              Instead of: "...because it is <em>stressful</em>."<br/>
+              Try: "...because it physically <em>destroys your soul</em> at 11PM."
+            </div>
+          </div>
+          <div class="stretch-card support">
+            <div class="stretch-label">Need Help?</div>
+            <div class="stretch-title">This Is Your Moment</div>
+            <ul class="stretch-list">
+              <li>Raise your hand. The teacher is coming to you.</li>
+              <li>Show your notes. We will build the sentence together.</li>
+              <li>You only need <strong>one good line</strong>. That is enough.</li>
+              <li>Korean notes are okay. We will translate together.</li>
+            </ul>
+            <div class="stretch-example">
+              Your job right now:<br/>
+              Write <strong>one complete sentence</strong> with a because.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART 2: The Countdown -->
+      <div class="lab-part hidden" id="part-countdown">
+        <div class="lab-split">
+          <div class="lab-left">
+            <div class="script-line">
+              <span class="host-tag">HOST B</span>
+              "To help our teacher, here is our Top 3 Survival Countdown!"
+            </div>
+            <div class="script-line countdown-line">
+              <span class="host-tag">HOST A</span>
+              "Number 3 is <span class="blank-highlight">[Item]</span>
+              because it is <span class="blank-highlight">[Adjective]</span>
+              and without it, our teacher will
+              <span class="blank-highlight">[Consequence]</span>."
+            </div>
+            <div class="script-line countdown-line">
+              <span class="host-tag">HOST B</span>
+              "Number 2 is <span class="blank-highlight">[Item]</span>
+              because it is <span class="blank-highlight">[Adjective]</span>
+              and the last time someone ignored this,
+              <span class="blank-highlight">[Dramatic Result]</span>."
+            </div>
+            <div class="script-line countdown-line">
+              <span class="host-tag">HOST A</span>
+              "And the Number 1 most critical survival tip is
+              <span class="blank-highlight">[Item]</span>.
+              This is not a suggestion. This is a warning. Because
+              <span class="blank-highlight">[Reason]</span>."
+            </div>
+          </div>
+          <div class="lab-right">
+            <div class="adjective-bank" id="adjective-bank">
+              <!-- Pills injected by script-lab.js -->
+            </div>
+            <div class="formula-box">
+              <div class="formula-label">The Upgrade</div>
+              <div class="formula-text">
+                Don't just say <em>why</em> it's important.<br />
+                Say what happens <em>without</em> it.<br />
+                Make it dramatic.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end slide-scriptlab -->
+
+
+    <!-- ==========================================
+         SLIDE 03: SPONSOR MARKET
+    ========================================== -->
+    <div class="slide" id="slide-sponsors">
+      <div class="sponsor-header">
+        <h1 class="slide-title">Sponsor Market</h1>
+        <p class="slide-sub">Claim your brand. Own your segment.</p>
+      </div>
+      <div class="sponsor-grid" id="sponsor-grid">
+        <!-- Injected by sponsor-market.js -->
+      </div>
+      <div class="sponsor-footer">
+        <p>
+          <span class="host-tag-inline">HOST B</span>
+          "This segment is brought to you by
+          <span class="blank-highlight">[Sponsor]</span>!"
+        </p>
+        <p>
+          <span class="host-tag-inline">HOST A</span>
+          "It is <span class="blank-highlight">[Adj]</span> and <span class="blank-highlight">[Adj]</span>.
+          Every Korean person needs this because <span class="blank-highlight">[Reason]</span>.
+          Buy it now."
+        </p>
+      </div>
+    </div>
+
+
+    <!-- ==========================================
+         SLIDE 04: LIVE BROADCAST
+    ========================================== -->
+    <div class="slide" id="slide-broadcast">
+      <div class="broadcast-layout">
+
+        <!-- Left: Wheel -->
+        <div class="broadcast-left">
+          <div class="broadcast-section-label">Spin the Wheel</div>
+          <canvas id="spin-wheel" width="400" height="400"></canvas>
+          <button class="spin-btn" id="spin-btn">SPIN</button>
+        </div>
+
+        <!-- Right: Selected team + controls -->
+        <div class="broadcast-right">
+          <div class="broadcast-section-label">Now On Air</div>
+
+          <div class="on-air-panel" id="on-air-panel">
+            <div class="on-air-placeholder" id="on-air-placeholder">
+              Spin the wheel to select a team
+            </div>
+            <div class="on-air-team hidden" id="on-air-team">
+              <div class="on-air-team-name" id="on-air-team-name"></div>
+              <div class="on-air-topic" id="on-air-topic">Assign topics first in the Hotline Board</div>
+            </div>
+          </div>
+
+          <!-- Timer -->
+          <div class="broadcast-timer">
+            <div class="timer-display" id="timer-display">03:00</div>
+            <div class="timer-controls">
+              <button class="timer-btn" id="timer-start">START</button>
+              <button class="timer-btn" id="timer-pause">PAUSE</button>
+              <button class="timer-btn" id="timer-reset">RESET</button>
+            </div>
+          </div>
+
+          <button class="trigger-call-btn" id="trigger-call-btn">
+            &#9742; TRIGGER LIVE CALL
+          </button>
+
+          <button class="signoff-btn" id="signoff-btn">Close Show</button>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end #slide-container -->
+
+
+  <!-- ============================================================
+       EMERGENCY OVERLAY
+  ============================================================ -->
+  <div class="emergency-overlay hidden" id="emergency-overlay">
+    <div class="emergency-modal">
+      <div class="emergency-top">
+        <div class="emergency-badge">&#9642; LIVE CALLER EMERGENCY &#9642;</div>
+        <h2 class="emergency-title" id="emergency-title"></h2>
+        <p class="emergency-scenario" id="emergency-scenario"></p>
+      </div>
+      <div class="emergency-options">
+        <div class="emergency-option" id="option-a">
+          <div class="option-label">Option A</div>
+          <div class="option-text" id="option-a-text"></div>
+        </div>
+        <div class="emergency-option" id="option-b">
+          <div class="option-label">Option B</div>
+          <div class="option-text" id="option-b-text"></div>
+        </div>
+      </div>
+      <div class="emergency-footer">
+        <div class="formula-reminder">
+          "Our advice is to choose Option
+          <span class="blank-highlight">[A or B]</span>
+          because
+          <span class="blank-highlight">[Reason]</span>."
+        </div>
+        <div class="emergency-btns">
+          <button class="emergency-next-btn" id="emergency-next-btn">Next Emergency</button>
+          <button class="emergency-close-btn" id="emergency-close-btn">Close Call</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       SIGN-OFF OVERLAY
+  ============================================================ -->
+  <div class="signoff-overlay hidden" id="signoff-overlay">
+    <div class="signoff-modal">
+      <p><span class="host-tag-inline">HOST B</span> "Good luck out there, teacher! And that is all the time we have for today's hotline broadcast."</p>
+      <p><span class="host-tag-inline">HOST A</span> "See you next time on the platform. Goodbye!"</p>
+      <button class="signoff-close-btn" id="signoff-close-btn">CLOSE SHOW</button>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       JAVASCRIPT — data first, modules second, app last
+  ============================================================ -->
+  <script src="js/data-categories.js"></script>
+  <script src="js/data-sponsors.js"></script>
+  <script src="js/data-emergencies.js"></script>
+  <script src="js/data-adjectives.js"></script>
+
+  <script src="js/hotline-board.js"></script>
+  <script src="js/script-lab.js"></script>
+  <script src="js/sponsor-market.js"></script>
+  <script src="js/spin-wheel.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/emergency.js"></script>
+  <script src="js/signoff.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

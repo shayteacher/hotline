@@ -1,0 +1,161 @@
+/* ============================================================
+   SLIDE-SPONSORS.CSS
+   ============================================================ */
+
+#slide-sponsors {
+  gap: var(--gap-md);
+}
+
+.sponsor-header { flex-shrink: 0; }
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  flex: 1;
+}
+
+.sponsor-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem;
+  cursor: pointer;
+  transition: all var(--transition);
+  position: relative;
+  min-height: 100px;
+  gap: 0.4rem;
+}
+
+.sponsor-card:hover {
+  border-color: var(--neon-blue);
+  box-shadow: var(--glow-blue);
+  transform: translateY(-3px);
+}
+
+.sponsor-emoji {
+  font-size: 2.4rem;
+  transition: filter var(--transition), opacity var(--transition);
+}
+
+.sponsor-name {
+  font-family: var(--font-condensed);
+  font-size: var(--size-xs);
+  color: var(--text-muted);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Claimed state */
+.sponsor-card.claimed { cursor: default; }
+.sponsor-card.claimed .sponsor-emoji,
+.sponsor-card.claimed .sponsor-name { filter: grayscale(1); opacity: 0.25; }
+
+.claimed-badge {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18,18,20,0.65);
+  border-radius: 8px;
+}
+
+.claimed-text {
+  font-family: var(--font-condensed);
+  font-size: var(--size-sm);
+  font-weight: 800;
+  color: var(--neon-yellow);
+  text-align: center;
+  background: rgba(0,0,0,0.8);
+  border: 2px solid var(--neon-yellow);
+  padding: 0.2rem 0.7rem;
+  border-radius: 4px;
+  letter-spacing: 1px;
+  box-shadow: var(--glow-yellow);
+}
+
+/* Footer script */
+.sponsor-footer {
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-left: 5px solid var(--neon-yellow);
+  border-radius: 8px;
+  padding: var(--gap-sm) var(--gap-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.sponsor-footer p { font-size: var(--size-base); }
+
+/* Claim modal */
+.claim-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.87);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 2000;
+}
+
+.claim-modal {
+  background: var(--bg-card);
+  border: 3px solid var(--neon-blue);
+  border-radius: 14px;
+  padding: var(--gap-lg);
+  text-align: center;
+  min-width: 480px;
+  box-shadow: var(--glow-blue);
+}
+
+.claim-modal h3 {
+  font-family: var(--font-display);
+  font-size: var(--size-xl);
+  color: var(--neon-blue);
+  margin-bottom: var(--gap-md);
+}
+
+.team-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: var(--gap-md);
+}
+
+.team-btn {
+  background: var(--bg-surface);
+  border: 2px solid var(--border);
+  color: var(--text-primary);
+  font-family: var(--font-condensed);
+  font-size: var(--size-md);
+  font-weight: 700;
+  padding: 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.team-btn:hover {
+  border-color: var(--neon-blue);
+  color: var(--neon-blue);
+  box-shadow: var(--glow-blue);
+}
+
+.claim-cancel {
+  background: transparent;
+  border: 2px solid var(--text-dim);
+  color: var(--text-muted);
+  font-family: var(--font-condensed);
+  font-size: var(--size-sm);
+  padding: 0.4rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.claim-cancel:hover { border-color: var(--neon-red); color: var(--neon-red); }

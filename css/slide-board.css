@@ -1,0 +1,188 @@
+/* ============================================================
+   SLIDE-WARMUP.CSS + SLIDE-BOARD.CSS
+   ============================================================ */
+
+/* ---- WARM-UP ---- */
+#slide-warmup {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.warmup-inner { max-width: 1300px; padding: var(--gap-lg); }
+
+.warmup-label {
+  font-family: var(--font-condensed);
+  font-size: var(--size-md);
+  color: var(--text-muted);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: var(--gap-md);
+}
+
+.warmup-sentence {
+  font-size: var(--size-xl);
+  font-weight: 700;
+  color: var(--neon-blue);
+  line-height: 1.35;
+  text-shadow: 0 0 40px rgba(0,200,255,0.5);
+}
+
+/* ---- HOTLINE BOARD ---- */
+#slide-board {
+  justify-content: center;
+  align-items: center;
+}
+
+.board-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-md);
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Number input row */
+.number-input-row {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-md);
+  margin-top: var(--gap-sm);
+}
+
+.num-input {
+  font-family: var(--font-display);
+  font-size: var(--size-3xl); /* giant — TV-readable */
+  color: var(--neon-blue);
+  background: var(--bg-card);
+  border: 3px solid var(--neon-blue);
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+  outline: none;
+  box-shadow: var(--glow-blue);
+  -moz-appearance: textfield;
+}
+
+.num-input::-webkit-outer-spin-button,
+.num-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+.num-arrow {
+  font-size: var(--size-2xl);
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.num-arrow:hover {
+  border-color: var(--neon-blue);
+  color: var(--neon-blue);
+  box-shadow: var(--glow-blue);
+}
+
+.submit-btn {
+  font-family: var(--font-display);
+  font-size: var(--size-xl);
+  letter-spacing: 4px;
+  color: var(--bg);
+  background: var(--neon-blue);
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 4rem;
+  cursor: pointer;
+  box-shadow: var(--glow-blue);
+  transition: all var(--transition);
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background: #fff;
+  transform: scale(1.03);
+}
+
+/* ---- Topic Reveal ---- */
+#board-reveal {
+  gap: var(--gap-sm);
+  text-align: center;
+}
+
+.reveal-category {
+  font-family: var(--font-display);
+  font-size: var(--size-2xl);
+  letter-spacing: 4px;
+  line-height: 1;
+  /* color set dynamically per category */
+}
+
+.reveal-subject-label {
+  font-family: var(--font-condensed);
+  font-size: var(--size-sm);
+  color: var(--text-muted);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-top: var(--gap-sm);
+}
+
+.reveal-subject {
+  font-family: var(--font-display);
+  font-size: var(--size-3xl);
+  color: var(--text-primary);
+  line-height: 1.05;
+  text-shadow: 0 0 40px rgba(255,255,255,0.15);
+}
+
+.reveal-vibe {
+  font-family: var(--font-condensed);
+  font-size: var(--size-md);
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 0.3rem;
+}
+
+.reveal-instruction {
+  font-family: var(--font-condensed);
+  font-size: var(--size-md);
+  color: var(--neon-yellow);
+  letter-spacing: 2px;
+  background: rgba(255,230,0,0.08);
+  border: 2px solid var(--neon-yellow);
+  border-radius: 8px;
+  padding: 0.8rem 2rem;
+  margin-top: var(--gap-sm);
+  box-shadow: var(--glow-yellow);
+}
+
+.pick-again-btn {
+  background: transparent;
+  border: 2px solid var(--text-dim);
+  color: var(--text-muted);
+  font-family: var(--font-condensed);
+  font-size: var(--size-sm);
+  letter-spacing: 2px;
+  padding: 0.4rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all var(--transition);
+  margin-top: var(--gap-sm);
+}
+
+.pick-again-btn:hover {
+  border-color: var(--neon-blue);
+  color: var(--neon-blue);
+}
+
+/* Category accent colors */
+.cat-school   { color: #00c8ff; }
+.cat-hagwon   { color: #c084fc; }
+.cat-food     { color: #ff6b35; }
+.cat-tech     { color: #00ff88; }
+.cat-fashion  { color: #ff6bae; }
